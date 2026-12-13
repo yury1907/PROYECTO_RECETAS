@@ -1,0 +1,8 @@
+{
+  "name": "recetas-innovadoras",
+  "version": "1.0.0",
+  "description": "Plataforma interactiva de recetas: frontend HTML/CSS/JS y backend Node.js",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "ISC"
+}

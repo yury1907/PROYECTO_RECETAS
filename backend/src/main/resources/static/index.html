@@ -1,0 +1,184 @@
+<!doctype html>
+<!-- Mapa con todas las pantallas. Estilos: css/styles.css -->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mapa de pantallas · Recetas Innovadoras</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      body {
+        background: #f1f1f4;
+      }
+      .mapa-top {
+        background: #fff;
+        border-bottom: 1px solid var(--borde);
+        padding: 28px 0 22px;
+      }
+      .mapa-top h1 {
+        margin-bottom: 4px;
+      }
+      .flujo {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-top: 18px;
+      }
+      .flujo a {
+        background: var(--gris-claro);
+        border: 1px solid var(--borde);
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .flujo a:hover {
+        background: var(--negro);
+        color: #fff;
+      }
+      .flujo i {
+        color: var(--gris);
+        font-style: normal;
+      }
+      .marcos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(460px, 1fr));
+        gap: 28px;
+        padding: 32px 24px 64px;
+        max-width: 1500px;
+        margin: 0 auto;
+      }
+      .marco {
+        background: #fff;
+        border: 1px solid var(--borde);
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+        scroll-margin-top: 16px;
+      }
+      .marco:target {
+        outline: 3px solid var(--coral);
+      }
+      .marco-barra {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 16px;
+        border-bottom: 1px solid var(--borde);
+      }
+      .marco-barra strong {
+        font-size: 15px;
+      }
+      .marco-barra a {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--rojo);
+      }
+      .visor {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        background: #fff;
+      }
+      .visor iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 1280px;
+        height: 800px;
+        border: 0;
+        transform-origin: 0 0;
+      }
+      .bloqueada {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: var(--gris-claro);
+        font-weight: 600;
+        text-align: center;
+      }
+      .visor:has(.bloqueada) {
+        aspect-ratio: 16/10;
+        height: auto !important;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="mapa-top">
+      <div class="contenedor">
+        <div class="logo" style="margin-bottom: 14px">
+          <span class="ico">🍳</span><b>RECETAS INNOVADORAS</b>
+        </div>
+        <h1>Mapa de pantallas</h1>
+        <p class="sub" style="margin-bottom: 0">
+          Punto de entrada del proyecto: toca un botón para ir a esa pantalla, o usa los marcos de
+          abajo para verlas funcionando.
+        </p>
+        <nav class="flujo" id="flujo" aria-label="Flujo de pantallas"></nav>
+      </div>
+    </header>
+    <p class="aviso contenedor" id="aviso-sesion" hidden style="margin: 20px auto 0">
+      Para ver las pantallas internas primero <a href="registro.html">crea tu cuenta</a> o
+      <a href="login.html">inicia sesión</a>; luego vuelve a este mapa.
+    </p>
+    <main class="marcos" id="marcos"></main>
+    <footer class="footer">Todas las pantallas comparten la misma sesión de usuario.</footer>
+
+    <script>
+      const PANTALLAS = [
+        ['login', '00 · Login', 'login.html'],
+        ['inicio', '01 · Inicio', 'inicio.html'],
+        ['buscar', '02 · Buscar', 'buscar.html'],
+        ['categorias', '03 · Categorías', 'categorias.html'],
+        ['receta', '04 · Detalle de receta', 'receta.html?id=1'],
+        ['favoritas', '05 · Recetas favoritas', 'favoritas.html'],
+        ['perfil', '06 · Perfil / Contacto', 'perfil.html'],
+        ['comunidad', '07 · Comunidad (subir fotos y videos)', 'comunidad.html'],
+        ['registro', '08 · Registro', 'registro.html'],
+        ['olvide', '09 · Recuperar contraseña', 'olvide.html'],
+      ];
+
+      // Las pantallas internas requieren una cuenta: se muestran cuando hay sesión iniciada
+      const PUBLICAS = ['login', 'registro', 'olvide'];
+      let hayUsuario = false;
+      try {
+        hayUsuario = !!JSON.parse(localStorage.getItem('usuario'));
+      } catch (e) {}
+
+      document.getElementById('flujo').innerHTML = PANTALLAS.map(
+        ([id, t, url]) => `<a href="${url}">${t}</a>`,
+      ).join('<i>→</i>');
+
+      document.getElementById('aviso-sesion').hidden = hayUsuario;
+      document.getElementById('marcos').innerHTML = PANTALLAS.map(([id, t, url]) => {
+        const visible = hayUsuario || PUBLICAS.includes(id);
+        return `
+      <section class="marco" id="${id}">
+        <div class="marco-barra"><strong>${t}</strong><a href="${url}" target="_blank" rel="noopener">Abrir ↗</a></div>
+        <div class="visor">${
+          visible
+            ? `<iframe src="${url}" title="${t}" loading="lazy"></iframe>`
+            : `<div class="bloqueada"><p>🔒 Inicia sesión para ver esta pantalla</p><a class="btn btn-dark" href="login.html">Iniciar sesión</a></div>`
+        }</div>
+      </section>`;
+      }).join('');
+
+      // Escala cada marco (1280x800) al ancho disponible de su tarjeta
+      function escalar() {
+        document.querySelectorAll('.visor').forEach((v) => {
+          const k = v.clientWidth / 1280;
+          v.style.height = 800 * k + 'px';
+          const f = v.querySelector('iframe');
+          if (f) f.style.transform = `scale(${k})`;
+        });
+      }
+      window.addEventListener('resize', escalar);
+      escalar();
+    </script>
+  </body>
+</html>

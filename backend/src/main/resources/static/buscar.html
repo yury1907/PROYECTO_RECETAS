@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- Búsqueda con filtros. Estilos: css/styles.css -->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buscar · Recetas Innovadoras</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header" id="header"></header>
+    <main class="contenedor">
+      <h1>Todas las recetas</h1>
+      <p class="sub">Encuentra la receta perfecta para ti.</p>
+      <div class="buscador">
+        <input id="q" type="search" placeholder="Buscar receta..." aria-label="Buscar receta" />
+      </div>
+      <div class="buscar-layout">
+        <aside class="filtros">
+          <h3>Categorías</h3>
+          <div id="cats"></div>
+          <h3>Tiempo</h3>
+          <label><input type="radio" name="tiempo" value="todos" checked /> Todos</label>
+          <label><input type="radio" name="tiempo" value="lt15" /> &lt; 15 min</label>
+          <label><input type="radio" name="tiempo" value="15-30" /> 15-30 min</label>
+          <label><input type="radio" name="tiempo" value="gt30" /> &gt; 30 min</label>
+        </aside>
+        <section><div class="rejilla" id="resultados"></div></section>
+      </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/pages/buscar.js"></script>
+  </body>
+</html>

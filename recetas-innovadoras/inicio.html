@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Pantalla principal. Estilos: css/styles.css -->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inicio · Recetas Innovadoras</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header" id="header"></header>
+    <main class="contenedor">
+      <section class="hero">
+        <div>
+          <h1>Descubre recetas fáciles y deliciosas para cada ocasión</h1>
+          <p class="sub">Cocina, disfruta y comparte buenos momentos.</p>
+          <form class="buscador" id="form-buscar">
+            <input
+              id="q"
+              type="search"
+              placeholder="Buscar recetas..."
+              aria-label="Buscar recetas"
+            />
+            <button class="btn btn-dark" type="submit">Buscar</button>
+          </form>
+        </div>
+        <div class="foto" style="background: #c3f0a0">
+          <img src="img/ensalada-cesar.jpg" alt="Ensalada César" />
+        </div>
+      </section>
+      <div class="titulo-fila">
+        <h2>Recetas populares</h2>
+        <a href="buscar.html">Ver todas →</a>
+      </div>
+      <div class="rejilla" id="populares"></div>
+    </main>
+    <footer class="footer" id="footer"></footer>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/pages/inicio.js"></script>
+  </body>
+</html>

@@ -1,0 +1,196 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pasta carbonara",
+    "categoria": "Pastas",
+    "tiempo": 25,
+    "dificultad": "Fácil",
+    "emoji": "🍝",
+    "color": "linear-gradient(135deg,#f6d365,#fda085)",
+    "descripcion": "Una receta clásica, cremosa y llena de sabor. Perfecta para cualquier ocasión.",
+    "ingredientes": [
+      "200 g de pasta",
+      "100 g de panceta",
+      "2 huevos",
+      "50 g de queso parmesano",
+      "Sal y pimienta al gusto"
+    ],
+    "pasos": [
+      "Cocina la pasta en agua con sal.",
+      "Cocina la pancetta en un sartén.",
+      "Mezcla los huevos y el queso.",
+      "Une todo y sirve caliente."
+    ],
+    "imagen": "img/pasta.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Ensalada César",
+    "categoria": "Ensaladas",
+    "tiempo": 20,
+    "dificultad": "Fácil",
+    "emoji": "🥗",
+    "color": "linear-gradient(135deg,#a8e063,#56ab2f)",
+    "descripcion": "Lechuga crujiente, pollo dorado y aderezo cremoso con crutones.",
+    "ingredientes": [
+      "1 lechuga romana",
+      "150 g de pechuga de pollo",
+      "Crutones",
+      "Queso parmesano",
+      "Aderezo César"
+    ],
+    "pasos": [
+      "Asa el pollo con sal y pimienta.",
+      "Lava y corta la lechuga.",
+      "Mezcla con el aderezo.",
+      "Agrega pollo, crutones y parmesano."
+    ],
+    "imagen": "img/ensalada-cesar.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Ensalada fresca",
+    "categoria": "Ensaladas",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "emoji": "🥙",
+    "color": "linear-gradient(135deg,#c3f0a0,#7bc96f)",
+    "descripcion": "Vegetales de temporada con queso fresco y vinagreta de limón.",
+    "ingredientes": [
+      "2 tomates",
+      "1 pepino",
+      "Queso fresco",
+      "Aceitunas",
+      "Jugo de limón y aceite de oliva"
+    ],
+    "pasos": [
+      "Corta los vegetales en cubos.",
+      "Añade queso y aceitunas.",
+      "Aliña con limón y aceite.",
+      "Sirve de inmediato."
+    ],
+    "imagen": "img/ensalada-fresca.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Brownies de chocolate",
+    "categoria": "Postres",
+    "tiempo": 40,
+    "dificultad": "Media",
+    "emoji": "🍫",
+    "color": "linear-gradient(135deg,#8e5a3c,#4a2c1a)",
+    "descripcion": "Húmedos por dentro, crujientes por fuera y con mucho chocolate.",
+    "ingredientes": [
+      "200 g de chocolate",
+      "150 g de mantequilla",
+      "3 huevos",
+      "150 g de azúcar",
+      "100 g de harina"
+    ],
+    "pasos": [
+      "Derrite el chocolate con la mantequilla.",
+      "Bate huevos con azúcar y mezcla.",
+      "Incorpora la harina.",
+      "Hornea 25 minutos a 180 °C."
+    ],
+    "imagen": "img/brownies.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Tiramisú",
+    "categoria": "Postres",
+    "tiempo": 30,
+    "dificultad": "Media",
+    "emoji": "🍰",
+    "color": "linear-gradient(135deg,#e9d8c3,#b98b6a)",
+    "descripcion": "Postre italiano en capas de café, crema de mascarpone y cacao.",
+    "ingredientes": [
+      "250 g de mascarpone",
+      "3 huevos",
+      "80 g de azúcar",
+      "Galletas de soletilla",
+      "Café fuerte y cacao"
+    ],
+    "pasos": [
+      "Bate yemas con azúcar y mascarpone.",
+      "Moja las galletas en café.",
+      "Alterna capas de galleta y crema.",
+      "Refrigera 4 horas y espolvorea cacao."
+    ],
+    "imagen": "img/tiramisu.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Smoothie de fresa",
+    "categoria": "Bebidas",
+    "tiempo": 15,
+    "dificultad": "Fácil",
+    "emoji": "🥤",
+    "color": "linear-gradient(135deg,#ff9a9e,#fad0c4)",
+    "descripcion": "Bebida cremosa y refrescante con fresas y yogur.",
+    "ingredientes": [
+      "200 g de fresas",
+      "1 taza de yogur",
+      "1 banano",
+      "Hielo",
+      "Miel al gusto"
+    ],
+    "pasos": [
+      "Lava y corta las fresas.",
+      "Licúa todo con hielo.",
+      "Prueba y ajusta la miel.",
+      "Sirve frío."
+    ],
+    "imagen": "img/smoothie.jpg",
+    "posicion": "50% 28%"
+  },
+  {
+    "id": 7,
+    "nombre": "Hamburguesa casera",
+    "categoria": "Comida rápida",
+    "tiempo": 30,
+    "dificultad": "Media",
+    "emoji": "🍔",
+    "color": "linear-gradient(135deg,#f7b733,#fc4a1a)",
+    "descripcion": "Carne jugosa, queso derretido y vegetales frescos en pan artesanal.",
+    "ingredientes": [
+      "300 g de carne molida",
+      "2 panes de hamburguesa",
+      "Queso cheddar",
+      "Lechuga y tomate",
+      "Salsa al gusto"
+    ],
+    "pasos": [
+      "Forma las hamburguesas y sazona.",
+      "Cocina 4 minutos por lado.",
+      "Derrite el queso encima.",
+      "Arma con pan, vegetales y salsa."
+    ],
+    "imagen": "img/hamburguesa.jpg",
+    "posicion": "50% 50%"
+  },
+  {
+    "id": 8,
+    "nombre": "Curry de verduras",
+    "categoria": "Vegetariana",
+    "tiempo": 35,
+    "dificultad": "Fácil",
+    "emoji": "🍛",
+    "color": "linear-gradient(135deg,#f9d423,#ff4e50)",
+    "descripcion": "Guiso especiado de verduras y garbanzos con leche de coco.",
+    "ingredientes": [
+      "1 lata de garbanzos",
+      "1 zanahoria",
+      "1 papa",
+      "200 ml de leche de coco",
+      "2 cdas de pasta de curry"
+    ],
+    "pasos": [
+      "Sofríe la pasta de curry.",
+      "Agrega verduras y cubre con leche de coco.",
+      "Cocina 20 minutos a fuego bajo.",
+      "Sirve con arroz."
+    ],
+    "imagen": "img/curry.jpg"
+  }
+]

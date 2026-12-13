@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Cambiar contraseña. Estilos: css/styles.css -->
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nueva contraseña · Recetas Innovadoras</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="login">
+      <section class="login-arte" aria-hidden="true">
+        <img src="img/hamburguesa.jpg" alt="" />
+        <p>Cocina, disfruta y comparte buenos momentos</p>
+      </section>
+      <section class="login-form">
+        <h1>Crea tu nueva contraseña</h1>
+        <p class="sub">Elige una contraseña segura: mínimo 8 caracteres, con letras y números.</p>
+        <form id="form-restablecer" novalidate>
+          <div class="campo">
+            <label for="password">Nueva contraseña</label>
+            <input
+              id="password"
+              type="password"
+              placeholder="••••••••"
+              autocomplete="new-password"
+              required
+            />
+          </div>
+          <div class="campo">
+            <label for="password2">Repite la contraseña</label>
+            <input
+              id="password2"
+              type="password"
+              placeholder="••••••••"
+              autocomplete="new-password"
+              required
+            />
+          </div>
+          <button class="btn btn-coral btn-block" type="submit" id="guardar">
+            Guardar contraseña
+          </button>
+          <p class="msg" id="msg" role="status"></p>
+        </form>
+        <p class="pie-login"><a href="login.html">← Volver a iniciar sesión</a></p>
+      </section>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/pages/restablecer.js"></script>
+  </body>
+</html>
